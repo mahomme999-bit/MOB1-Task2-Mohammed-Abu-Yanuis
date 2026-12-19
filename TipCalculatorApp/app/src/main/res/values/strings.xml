@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tip Calculator App</string>
+    <string name="tip_amount_format">Tip Amount: %s</string>
+</resources>
