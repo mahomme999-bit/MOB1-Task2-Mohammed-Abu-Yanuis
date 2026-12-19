@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="instruction_tree">Tap the lemon tree to pick a lemon</string>
+    <string name="instruction_squeeze">Keep tapping the lemon to squeeze it</string>
+    <string name="instruction_drink">Tap the glass to drink your lemonade</string>
+    <string name="instruction_restart">Tap the empty glass to start over</string>
+    <string name="lemon_image_desc">Lemonade step image</string>
+</resources>
