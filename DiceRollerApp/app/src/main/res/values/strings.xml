@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Dice Roller</string>
+    <string name="app_title">Dice Roller</string>
+    <string name="roll_dice">Roll Dice</string>
+    <string name="dice_image_description">Dice face showing %d</string>
+    <string name="initial_roll_text">Tap Roll Dice to play!</string>
+    <string name="rolled_text">Rolled: %d</string>
+</resources>
