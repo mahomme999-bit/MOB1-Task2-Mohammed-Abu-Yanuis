@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.CoursesListApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize Material 3 attributes if needed -->
+    </style>
+</resources>
